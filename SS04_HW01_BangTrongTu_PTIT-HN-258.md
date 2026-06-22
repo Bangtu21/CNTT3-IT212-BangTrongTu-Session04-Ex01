@@ -1,0 +1,10 @@
+- Đáp án lựa chọn: B
+- Phân tích: 
+  - Vai trò: Prompt B chỉ định: "Hãy đóng vai trò là một Java Senior Developer" điều này giúp AI tiếp cận bài toán dưới góc nhìn của một lập trình viên giàu kinh nghiệm, ưu tiên các nguyên tắc Clean Code, Refactoring và khả năng bảo trì mã nguồn
+  - Mục tiêu: Prompt B nêu cụ thể "tái cấu trúc (refactor) logic rẽ nhánh lồng nhau phức tạp thành các câu lệnh điều kiện bảo vệ (guard clauses / return sớm)" AI biết chính xác cần thực hiện kỹ thuật gì thay vì chỉ "làm đẹp code".
+  - Ngữ cảnh: Prompt B cung cấp: class DiscountService có logic rẽ nhánh lồng nhau phức tạp cần được refactor. AI hiểu đây là bài toán cải thiện khả năng đọc và bảo trì của mã nguồn hiện có.
+  - Rằng buộc: Prompt B quy định: Giữ nguyên logic nghiệp vụ, không thay đổi kiểu dữ liệu đầu vào/đầu ra, sử dụng Java 11. Đây là phần cực kỳ quan trọng vì refactoring phải:"Thay đổi cấu trúc nhưng không thay đổi hành vi". Nếu không có ràng buộc này, AI có thể vô tình làm sai logic tính chiết khấu.
+  - Định dạng đầu ra: Prompt B yêu cầu: "Trình bày kết quả dưới dạng khối mã nguồn Java hoàn chỉnh kèm giải thích ngắn bằng tiếng Việt.". Nhờ vậy AI sẽ trả về đúng thứ người dùng cần sử dụng ngay.
+- Phân tích loại trừ các phương án còn lại:
+  - Prompt A: Không chỉ định vai trò, không nêu rõ kỹ thuật refactor cần thực hiện, không cung cấp ngữ cảnh cụ thể về class cần refactor, không có ràng buộc về việc giữ nguyên logic nghiệp vụ và kiểu dữ liệu đầu vào/đầu ra, không yêu cầu định dạng đầu ra cụ thể.
+  - Prompt C: Sai hướng kỹ thuật. Bài toán yêu cầu Refactor sang Guard Clauses. nhưng promt lại ép dùng Stream API
